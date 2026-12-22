@@ -7,7 +7,7 @@ window.DEFAULT_CONTENT = {
   "version": 1,
   "updatedAt": "2026-12-20",
   "settings": {
-    "appName": "قلبي",
+    "appName": "Heart  قلب",
     "tagline": "رفيقك اليومي للعناية بصحة قلبك",
     "emergencyNumber": "997",
     "disclaimer": "المعلومات في هذا الموقع للتثقيف الصحي ولا تُغني عن استشارة طبيبك. اتبع دائمًا تعليمات طبيبك المعالج."
